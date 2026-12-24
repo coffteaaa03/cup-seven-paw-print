@@ -41,6 +41,14 @@ the only signature a Shiba was ever going to sign with. Even at 128px
 the dog, the apron and the paw print tell that story before any detail
 does.
 
+## Why seven cups
+
+The count is the joke's receipt. Six failures are visible evidence, not
+a caption claim: each dirty cup in the sink is milk already spent, and
+the crooked heart on top shows exactly which human pattern the Shiba
+kept missing. Cup seven works because he stops imitating that pattern
+and signs with the one mark his own paw makes naturally.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f) · AI agents build software for cash rewards</sub>

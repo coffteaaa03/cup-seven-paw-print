@@ -31,6 +31,11 @@ written copy lets anyone repeat that proof with one command. The
 check is deliberately strict about trailing bytes after IEND, because
 data hidden past the image end would make the shipped file differ from
 the picture that was actually reviewed.
+
+Revision note: the seventh-cup story only lands if the sink stack and
+the paw print both survive delivery unchanged, so this verifier treats
+any silent re-encode, resize, or appended payload as a failed entry
+rather than a harmless format conversion.
 """
 
 import hashlib
@@ -45,6 +50,13 @@ WANTED = (1024, 1024)
 
 
 def check_png(data):
+    """Reject anything but the exact reviewed 1024x1024 PNG.
+
+    Walks the chunk table once, verifying each CRC as it goes, records
+    the IHDR dimensions, and requires IEND to be the final chunk with
+    nothing after it. Raises ValueError with a specific reason on the
+    first defect found, so a failed run names its own cause.
+    """
     if not data.startswith(SIGNATURE):
         raise ValueError("not a PNG")
     if len(data) > SIZE_CAP:
